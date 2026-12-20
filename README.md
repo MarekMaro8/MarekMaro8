@@ -2,7 +2,7 @@
 I combine my domain expertise as a personal trainer with modern software development practices. My approach is simple: **understand the process, optimize the logic, and write clean, maintainable code.** I don't just build apps; I solve real-world industry problems I've experienced firsthand.<br><br>- 🔭 I’m currently working on FitBond  a robust backend for personal trainer management.<br>- 🛠 I specialize in Java 17+, Spring Boot 3, and Cloud Infrastrucure<br>- ⚙️ I utilize Docker and GitHub Actions to ensure smooth CI/CD workflows.<br>-🎓 I’m currently studying: Computer Science & Cybersecurity Engineering, focusing on building resilient systems and secure software development lifecycles.<br>- 🎯 My Goal is to continuously evolve as a Software Engineer by building complex, scalable systems and expanding my technical expertise. I am eager to collaborate with like-minded professionals to solve challenging problems and contribute to innovative projects. Currently seeking new opportunities to grow and deliver value.
 
 ### 💼 Career Status
-- 👀 **I am currently looking for new professional opportunities** as a Java / Backend Developer.
+💻 I am currently working as a Java / Backend Developer, developing software solutions for the healthcare and banking sectors.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/MarekKuzbinski)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:marek.kuzbinski8@gmail.com) 
