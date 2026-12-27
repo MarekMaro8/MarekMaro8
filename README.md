@@ -1,8 +1,34 @@
-# 💫 About Me:
-I combine my domain expertise as a personal trainer with modern software development practices. My approach is simple: **understand the process, optimize the logic, and write clean, maintainable code.** I don't just build apps; I solve real-world industry problems I've experienced firsthand.<br><br>- 🔭 I’m currently working on FitBond  a robust backend for personal trainer management.<br>- 🛠 I specialize in Java 17+, Spring Boot 3, and Cloud Infrastrucure<br>- ⚙️ I utilize Docker and GitHub Actions to ensure smooth CI/CD workflows.<br>-🎓 I’m currently studying: Computer Science & Cybersecurity Engineering, focusing on building resilient systems and secure software development lifecycles.<br>- 🎯 My Goal is to continuously evolve as a Software Engineer by building complex, scalable systems and expanding my technical expertise. I am eager to collaborate with like-minded professionals to solve challenging problems and contribute to innovative projects. Currently seeking new opportunities to grow and deliver value.
+👨‍💻 About Me
 
-### 💼 Career Status
-💻 I am currently working as a Java / Backend Developer, developing software solutions for the healthcare and banking sectors.
+I'm a Java Backend Developer focused on designing and building scalable, secure, and maintainable software solutions.
+
+My professional experience includes developing backend systems for the banking and healthcare sectors, working with Java, Spring Boot, microservice architectures, and cloud-native technologies.
+
+I enjoy solving complex engineering challenges, improving system performance, and turning business requirements into reliable, production-ready solutions.
+
+My approach to software development is straightforward: understand the problem, design with purpose, and build for the long term.
+
+🚀 What I'm Working On
+
+💼 Professional Development: Developing and maintaining Java-based backend services, REST APIs, and distributed systems.
+
+🔭 FitBond: Designing and developing an independent software platform, with a focus on backend architecture, scalability, and workflow automation.
+
+🏗️ Software Architecture: Expanding my knowledge of microservices, event-driven architecture, distributed systems, and design patterns.
+
+⚡ DevOps & Cloud: Working with Docker, Kubernetes, CI/CD pipelines, and cloud infrastructure.
+
+🎓 Education: Studying Computer Science & Cybersecurity Engineering, with a focus on secure software development.
+
+📚 Continuous Learning: Improving my expertise in Java, Spring Boot, concurrency, performance optimization, and system design.
+
+🎯 Engineering Philosophy
+
+I believe great software engineering goes beyond writing functional code. It requires understanding business needs, making thoughtful architectural decisions, and building systems that are reliable, testable, and easy to maintain.
+
+I value clean code, pragmatic solutions, automated testing, and continuous improvement.
+
+My goal is to continuously evolve as a Software Engineer, deepen my understanding of complex architectures, and contribute to challenging, high-impact projects.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/MarekKuzbinski)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:marek.kuzbinski8@gmail.com) 
