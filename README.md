@@ -1,4 +1,4 @@
-##👨‍💻 About Me
+# 👨‍💻 About Me
 
 I'm a Java Backend Developer focused on designing and building scalable, secure, and maintainable software solutions.
 
@@ -8,7 +8,7 @@ I enjoy solving complex engineering challenges, improving system performance, an
 
 My approach to software development is straightforward: understand the problem, design with purpose, and build for the long term.
 
-🚀 What I'm Working On
+# 🚀 What I'm Working On
 
 💼 Professional Development: Developing and maintaining Java-based backend services, REST APIs, and distributed systems.
 
@@ -22,7 +22,7 @@ My approach to software development is straightforward: understand the problem, 
 
 📚 Continuous Learning: Improving my expertise in Java, Spring Boot, concurrency, performance optimization, and system design.
 
-🎯 Engineering Philosophy
+# 🎯 Engineering Philosophy
 
 I believe great software engineering goes beyond writing functional code. It requires understanding business needs, making thoughtful architectural decisions, and building systems that are reliable, testable, and easy to maintain.
 
